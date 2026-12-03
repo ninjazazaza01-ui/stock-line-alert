@@ -1,25 +1,11 @@
 {
-  "2026-12-02:drop": [],
-  "2026-12-02:momentum": [
-    "AMD",
-    "ASTS",
-    "AVGO",
-    "CRWV",
-    "INTC",
-    "LUNR",
-    "META",
-    "MU",
-    "NTAP",
-    "NVDA",
-    "PLTR",
-    "RKLB",
-    "SMCI",
-    "SNDK",
-    "STX",
-    "TSLA",
-    "TSM",
-    "VSAT",
-    "WDC"
+  "2026-12-03:drop": [
+    "NTAP"
   ],
-  "last_summary_hour": "2026-12-02 11"
+  "2026-12-03:momentum": [
+    "CRWV",
+    "LLY",
+    "UNH"
+  ],
+  "last_summary_hour": "2026-12-03 10"
 }
