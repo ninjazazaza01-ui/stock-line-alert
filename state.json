@@ -1,11 +1,15 @@
 {
-  "2026-12-03:drop": [
-    "NTAP"
-  ],
-  "2026-12-03:momentum": [
+  "2026-12-04:drop": [],
+  "2026-12-04:momentum": [
+    "AMD",
+    "ASML",
     "CRWV",
-    "LLY",
-    "UNH"
+    "INTC",
+    "MU",
+    "NTAP",
+    "RKLB",
+    "VSAT",
+    "WDC"
   ],
-  "last_summary_hour": "2026-12-03 15"
+  "last_summary_hour": "2026-12-04 07"
 }
