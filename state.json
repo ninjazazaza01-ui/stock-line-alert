@@ -1,5 +1,25 @@
 {
-  "2026-12-04:drop": [],
+  "2026-12-04:drop": [
+    "AMD",
+    "ASTS",
+    "AVGO",
+    "CRWV",
+    "ECHO",
+    "INTC",
+    "LUNR",
+    "MSFT",
+    "MU",
+    "NVDA",
+    "ORCL",
+    "RKLB",
+    "SMCI",
+    "SNDK",
+    "SPCX",
+    "STX",
+    "TSM",
+    "VSAT",
+    "WDC"
+  ],
   "2026-12-04:momentum": [
     "AMD",
     "ASML",
@@ -11,5 +31,5 @@
     "VSAT",
     "WDC"
   ],
-  "last_summary_hour": "2026-12-04 08"
+  "last_summary_hour": "2026-12-04 16"
 }
