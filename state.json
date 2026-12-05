@@ -1,5 +1,5 @@
 {
-  "2026-12-04:drop": [
+  "2026-12-05:drop": [
     "AMD",
     "ASTS",
     "AVGO",
@@ -20,17 +20,8 @@
     "VSAT",
     "WDC"
   ],
-  "2026-12-04:momentum": [
-    "AMD",
-    "ASML",
-    "CRWV",
-    "INTC",
-    "LLY",
-    "MU",
-    "NTAP",
-    "RKLB",
-    "VSAT",
-    "WDC"
+  "2026-12-05:momentum": [
+    "LLY"
   ],
-  "last_summary_hour": "2026-12-04 21"
+  "last_summary_hour": "2026-12-05 02"
 }
