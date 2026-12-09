@@ -1,25 +1,23 @@
 {
-  "2026-12-08:drop": [
+  "2026-12-09:drop": [
+    "TSLA",
+    "VSAT"
+  ],
+  "2026-12-09:momentum": [
     "AMD",
     "CRWV",
+    "INTC",
     "LUNR",
     "MU",
-    "SMCI",
-    "SNDK",
-    "STX",
-    "TSLA",
-    "TSM",
-    "WDC"
-  ],
-  "2026-12-08:momentum": [
-    "ECHO",
-    "META",
-    "MSFT",
     "NTAP",
+    "NVDA",
     "ORCL",
     "PLTR",
-    "RKLB",
-    "SPCX"
+    "SMCI",
+    "SNDK",
+    "SPCX",
+    "STX",
+    "WDC"
   ],
-  "last_summary_hour": "2026-12-08 23"
+  "last_summary_hour": "2026-12-09 23"
 }
