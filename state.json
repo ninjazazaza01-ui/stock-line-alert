@@ -1,29 +1,10 @@
 {
-  "2026-12-11:drop": [
-    "AMD",
-    "AMZN",
-    "ASML",
-    "ASTS",
+  "2026-12-12:drop": [
     "CRWV",
-    "GOOGL",
-    "INTC",
-    "JNJ",
     "LUNR",
-    "MSFT",
-    "MU",
     "NTAP",
-    "NVDA",
-    "ORCL",
-    "PLTR",
-    "RKLB",
-    "SMCI",
-    "SNDK",
-    "STX",
-    "TSM",
-    "UNH",
-    "VSAT",
-    "WDC"
+    "VSAT"
   ],
-  "2026-12-11:momentum": [],
-  "last_summary_hour": "2026-12-11 06"
+  "2026-12-12:momentum": [],
+  "last_summary_hour": "2026-12-12 01"
 }
