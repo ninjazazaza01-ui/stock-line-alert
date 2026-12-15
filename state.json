@@ -1,20 +1,17 @@
 {
-  "2026-12-12:drop": [
+  "2026-12-15:drop": [
+    "ASML",
     "CRWV",
+    "INTC",
     "LUNR",
-    "NTAP",
+    "META",
+    "NVDA",
     "VSAT"
   ],
-  "2026-12-12:momentum": [
-    "AMD",
-    "ASML",
-    "AVGO",
-    "INTC",
-    "META",
-    "MU",
-    "SPCX",
-    "TSM",
+  "2026-12-15:momentum": [
+    "STX",
+    "TSLA",
     "WDC"
   ],
-  "last_summary_hour": "2026-12-12 06"
+  "last_summary_hour": "2026-12-15 04"
 }
