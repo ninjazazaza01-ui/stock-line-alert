@@ -3,9 +3,19 @@
     "LUNR",
     "NVDA",
     "PFE",
+    "RKLB",
     "SNDK",
-    "STX"
+    "STX",
+    "VSAT"
   ],
-  "2026-12-16:momentum": [],
-  "last_summary_hour": "2026-12-16 06"
+  "2026-12-16:momentum": [
+    "ASML",
+    "CRWV",
+    "MU",
+    "SMCI",
+    "SNDK",
+    "STX",
+    "WDC"
+  ],
+  "last_summary_hour": "2026-12-16 18"
 }
