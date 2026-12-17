@@ -4,10 +4,15 @@
     "RKLB"
   ],
   "2026-12-17:momentum": [
+    "AMD",
+    "AMZN",
+    "ASML",
     "ASTS",
     "AVGO",
     "CRWV",
     "ECHO",
+    "GOOGL",
+    "INTC",
     "LUNR",
     "META",
     "MSFT",
@@ -15,12 +20,17 @@
     "NTAP",
     "NVDA",
     "ORCL",
+    "PFE",
+    "PLTR",
     "RKLB",
     "SMCI",
     "SNDK",
+    "SPCX",
     "STX",
+    "TSLA",
     "TSM",
+    "UNH",
     "WDC"
   ],
-  "last_summary_hour": "2026-12-17 18"
+  "last_summary_hour": "2026-12-17 22"
 }
