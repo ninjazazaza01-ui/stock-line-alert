@@ -3,6 +3,24 @@
     "PFE",
     "RKLB"
   ],
-  "2026-12-17:momentum": [],
-  "last_summary_hour": "2026-12-17 14"
+  "2026-12-17:momentum": [
+    "ASTS",
+    "AVGO",
+    "CRWV",
+    "ECHO",
+    "LUNR",
+    "META",
+    "MSFT",
+    "MU",
+    "NTAP",
+    "NVDA",
+    "ORCL",
+    "RKLB",
+    "SMCI",
+    "SNDK",
+    "STX",
+    "TSM",
+    "WDC"
+  ],
+  "last_summary_hour": "2026-12-17 18"
 }
