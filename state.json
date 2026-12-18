@@ -3,11 +3,19 @@
   "2026-12-18:momentum": [
     "AAPL",
     "AMZN",
+    "ASML",
+    "ASTS",
     "CRWV",
+    "ECHO",
+    "LUNR",
     "MSFT",
+    "NTAP",
+    "NVDA",
     "PLTR",
     "RKLB",
-    "TSLA"
+    "SMCI",
+    "TSLA",
+    "VSAT"
   ],
-  "last_summary_hour": "2026-12-18 17"
+  "last_summary_hour": "2026-12-18 21"
 }
