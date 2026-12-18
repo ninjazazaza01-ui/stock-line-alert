@@ -1,5 +1,13 @@
 {
   "2026-12-18:drop": [],
-  "2026-12-18:momentum": [],
-  "last_summary_hour": "2026-12-18 14"
+  "2026-12-18:momentum": [
+    "AAPL",
+    "AMZN",
+    "CRWV",
+    "MSFT",
+    "PLTR",
+    "RKLB",
+    "TSLA"
+  ],
+  "last_summary_hour": "2026-12-18 17"
 }
