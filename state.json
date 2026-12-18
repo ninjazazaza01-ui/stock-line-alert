@@ -1,36 +1,5 @@
 {
-  "2026-12-17:drop": [
-    "PFE",
-    "RKLB"
-  ],
-  "2026-12-17:momentum": [
-    "AMD",
-    "AMZN",
-    "ASML",
-    "ASTS",
-    "AVGO",
-    "CRWV",
-    "ECHO",
-    "GOOGL",
-    "INTC",
-    "LUNR",
-    "META",
-    "MSFT",
-    "MU",
-    "NTAP",
-    "NVDA",
-    "ORCL",
-    "PFE",
-    "PLTR",
-    "RKLB",
-    "SMCI",
-    "SNDK",
-    "SPCX",
-    "STX",
-    "TSLA",
-    "TSM",
-    "UNH",
-    "WDC"
-  ],
-  "last_summary_hour": "2026-12-17 22"
+  "2026-12-18:drop": [],
+  "2026-12-18:momentum": [],
+  "last_summary_hour": "2026-12-18 14"
 }
