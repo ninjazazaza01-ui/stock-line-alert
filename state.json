@@ -1,28 +1,19 @@
 {
-  "2026-12-22:drop": [
+  "2026-12-23:drop": [
     "AMD",
     "ASML",
     "ASTS",
-    "AVGO",
     "CRWV",
     "INTC",
     "LUNR",
     "MU",
     "NVDA",
-    "ORCL",
     "RKLB",
-    "SMCI",
     "SNDK",
-    "SPCX",
     "STX",
     "TSM",
     "WDC"
   ],
-  "2026-12-22:momentum": [
-    "ASTS",
-    "AVGO",
-    "GOOGL",
-    "LUNR"
-  ],
-  "last_summary_hour": "2026-12-22 19"
+  "2026-12-23:momentum": [],
+  "last_summary_hour": "2026-12-23 00"
 }
