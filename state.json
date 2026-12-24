@@ -2,6 +2,8 @@
   "2026-12-24:drop": [
     "VSAT"
   ],
-  "2026-12-24:momentum": [],
-  "last_summary_hour": "2026-12-24 19"
+  "2026-12-24:momentum": [
+    "CRWV"
+  ],
+  "last_summary_hour": "2026-12-24 23"
 }
