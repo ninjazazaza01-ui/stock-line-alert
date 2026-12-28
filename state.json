@@ -1,9 +1,11 @@
 {
-  "2026-12-25:drop": [
-    "VSAT"
+  "2026-12-28:drop": [
+    "ASTS",
+    "LUNR",
+    "RKLB"
   ],
-  "2026-12-25:momentum": [
-    "CRWV"
+  "2026-12-28:momentum": [
+    "ASML"
   ],
-  "last_summary_hour": "2026-12-25 23"
+  "last_summary_hour": "2026-12-28 18"
 }
