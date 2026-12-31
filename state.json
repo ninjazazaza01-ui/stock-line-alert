@@ -1,10 +1,8 @@
 {
-  "2026-12-30:drop": [
+  "2026-12-31:drop": [
     "ASTS",
-    "CRWV",
-    "MU",
-    "SPCX"
+    "CRWV"
   ],
-  "2026-12-30:momentum": [],
-  "last_summary_hour": "2026-12-30 20"
+  "2026-12-31:momentum": [],
+  "last_summary_hour": "2026-12-31 01"
 }
