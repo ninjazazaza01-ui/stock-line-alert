@@ -1,9 +1,7 @@
 {
-  "2026-12-31:drop": [
-    "ASTS",
-    "CRWV",
-    "LUNR"
+  "2027-01-01:drop": [
+    "CRWV"
   ],
-  "2026-12-31:momentum": [],
-  "last_summary_hour": "2026-12-31 20"
+  "2027-01-01:momentum": [],
+  "last_summary_hour": "2027-01-01 01"
 }
